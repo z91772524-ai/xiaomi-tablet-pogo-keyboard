@@ -1,0 +1,6 @@
+id=pad5_pogo_keyboard
+name=小米 Pad 5 磁吸键盘
+version=1.0
+versionCode=1
+author=Codex
+description=支持 nabu 原装触点键盘。执行按钮切换键盘，模块页面管理开机自动启用。

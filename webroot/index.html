@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pad 5 磁吸键盘</title>
+<style>
+:root{color-scheme:light dark}
+body{font:16px system-ui,sans-serif;margin:0;padding:24px;max-width:540px;margin:auto}
+h1{font-size:24px} section{margin:24px 0} h2{font-size:17px}
+button{font:inherit;padding:10px 16px;margin:0 8px 8px 0}
+pre{font:inherit;white-space:pre-wrap;line-height:1.6}
+</style>
+<h1>Pad 5 磁吸键盘</h1>
+<section><h2>当前键盘</h2><button data-action="on">开启键盘</button><button data-action="off">关闭键盘</button></section>
+<section><h2>开机自动启用</h2><button data-action="auto-on">启用自启动</button><button data-action="auto-off">关闭自启动</button></section>
+<pre id="status" aria-live="polite">正在读取状态…</pre>
+<script src="main.js" defer></script>
+</html>
